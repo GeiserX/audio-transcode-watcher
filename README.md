@@ -65,6 +65,7 @@ Edit `config.yaml` first so its outputs match the folders you mount; the example
 
 If you stream or host the transcoded library, these pair well with it:
 
+- **[Unraid](https://unraid.net/pricing?via=b4de8c)** — NAS and Docker/VM OS to keep your music library and run the watcher on one homelab server; the watcher installs from the Community Applications tab via `GeiserX/docker-templates`.
 - **[RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342)** — a managed seedbox with Jellyfin or Plex, on compatible plans, to stream the transcoded library.
 - **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a VPS to run the watcher next to your music library; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
