@@ -8,14 +8,16 @@ Containerized service that watches a source folder and automatically transcodes 
 - FFmpeg (audio transcoding)
 - watchdog (filesystem monitoring)
 - Docker (Python 3.14-slim + FFmpeg)
-- uv (dependency management, via uv.lock)
+- pip / Hatch (dependency management, via pyproject.toml)
 - pytest (testing)
 - Codecov (coverage)
 
 ## Development
 ```bash
 # Install dependencies
-uv sync
+python -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
 
 # Run tests
 pytest
