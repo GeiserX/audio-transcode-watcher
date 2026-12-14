@@ -15,6 +15,8 @@ Containerized service that watches a source folder and automatically transcodes 
 ## Development
 ```bash
 # Install dependencies
+python -m venv .venv
+source .venv/bin/activate
 pip install -e ".[dev]"
 
 # Run tests
