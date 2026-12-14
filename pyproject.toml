@@ -41,7 +41,7 @@ dev = [
     "pytest-cov>=4.0.0",
     "pytest-mock>=3.12.0",
     # Pinned so CI and local runs lint with the same rules.
-    "ruff==0.17.6",
+    "ruff==0.17.7",
 ]
 
 [project.scripts]
